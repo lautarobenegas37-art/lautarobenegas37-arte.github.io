@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los PibesClub</title>
+  <!-- Hoja de estilos principal: contiene tipografías, colores, layout y reglas responsive. -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Los PibesClub</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html" class="activo">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="productos">
+      <h2>Nuestros productos</h2>
+      <!--
+        Contenedor de tarjetas de producto:
+        - .tarjetas: grid/flex contenedor
+        - .tarjeta: bloque individual con imagen, título y descripción
+      -->
+      <div class="tarjetas">
+        <!-- Tarjeta: Espresso -->
+        <div class="tarjeta">
+          <!--
+            Imagen del producto:
+            - class .img-producto aplica tamaño fijo y object-fit: cover para recorte consistente
+            - src apunta a la carpeta proyecto_cafe/img donde están las fotos reales
+            - alt proporciona texto alternativo para accesibilidad
+          -->
+          <img class="img-producto" src="img/EMPANA ARABE.webp" alt="Empanada arabe">
+          <h3>Empanada Arabe</h3>
+          <p>Empana arabe tradición familiar.</p>
+        </div>
+
+        <!-- Tarjeta: Latte -->
+        <div class="tarjeta">
+          <img class="img-producto" src="img/MILANESA CON PURE.webp" alt="Las mejores mila">
+          <h3>Milanesa con Puré</h3>
+          <p>milanesa con pure reseta de la abuela.</p>
+        </div>
+
+        <!-- Tarjeta: Tostado artesanal -->
+        <div class="tarjeta">
+          <img class="img-producto" src="img/POLLO RELLENO.webp" alt="pollo relleno de los mejores">
+          <h3>Pollo Relleno</h3>
+          <p>Pollo relleno un plato que trae recuerdos en familia.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Los PibesClub | Cura Brochero, Córdoba.</p>
+  </footer>
+</body>
+</html>
